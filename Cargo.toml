@@ -1,0 +1,17 @@
+[package]
+name = "redis2026"
+version = "0.1.0"
+edition = "2021"
+description = "A Redis-compatible in-memory key-value store built in Rust"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+bytes = "1"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+clap = { version = "4", features = ["derive"] }
+regex-lite = "0.1"
+
+[[bin]]
+name = "redis2026"
+path = "src/main.rs"
